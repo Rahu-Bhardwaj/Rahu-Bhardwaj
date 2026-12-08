@@ -6,4 +6,6 @@ class Program
     {
         Console.WriteLine("Hello Git");
     }
+	
+	Console.WriteLine("Hello R");
 }
