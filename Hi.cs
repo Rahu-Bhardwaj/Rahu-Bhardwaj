@@ -1,0 +1,5 @@
+class IT {
+	
+	Console.WriteLine();
+	
+}
